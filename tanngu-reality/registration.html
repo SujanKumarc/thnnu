@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Register | Tanngu Reality</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/registration.css">
+</head>
+<body>
+<div class="registration-container">
+  <!-- Left Side - Company Introduction -->
+  <div class="branding-section">
+    <div class="branding-content">
+      <div class="logo">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="6" fill="#6366f1"/><path d="M8 24V12l8-6 8 6v12M13 24v-7h6v7" fill="none" stroke="#fff" stroke-width="2"/></svg>
+        <span>Tanngu Reality</span>
+      </div>
+      
+      <p class="welcome-text">WELCOME TO tanngu-reality</p>
+      
+      <h1 class="headline">A better way to move forward.</h1>
+      
+      <p class="description">Discover premium properties with Tanngu Reality. We offer curated real estate opportunities tailored to your needs, backed by dedicated relationship support and expert guidance throughout your property journey.</p>
+      
+      <div class="membership-highlight">
+        <h2 class="membership-title">Introducing tanngu-reality Circle</h2>
+        <p class="membership-intro">Our exclusive membership program for discerning clients</p>
+        
+        <ul class="benefits-list">
+          <li class="benefit-item">
+            <span class="benefit-icon">✦</span>
+            <span>Priority consultations</span>
+          </li>
+          <li class="benefit-item">
+            <span class="benefit-icon">✦</span>
+            <span>Curated property opportunities</span>
+          </li>
+          <li class="benefit-item">
+            <span class="benefit-icon">✦</span>
+            <span>Dedicated relationship support</span>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      
+      <p class="footer-text">YOUR PROPERTY JOURNEY STARTS HERE · INDIA</p>
+    </div>
+  </div>
+
+  <!-- Right Side - Registration Form -->
+  <div class="form-section">
+    <div class="form-container">
+      <!-- Header -->
+      <div class="form-header">
+        <a href="index.html" class="back-link">← Back to Home</a>
+        <p class="signin-link">Already a client? <a href="index.html">Sign in</a></p>
+      </div>
+
+      <!-- Account Selection -->
+      <div class="account-selection">
+        <h2 class="form-title">Create your account</h2>
+        
+        <div class="account-options">
+          <div class="account-card free-card" data-type="free">
+            <div class="card-number">01</div>
+            <span class="card-label">Free</span>
+            <h3 class="card-title">Standard Account</h3>
+            <p class="card-desc">Create a free account</p>
+            <ul class="card-features">
+              <li>Save properties</li>
+              <li>Send property enquiries</li>
+              <li>Track conversations</li>
+            </ul>
+            <button type="button" class="select-btn" data-plan="free">Select Free</button>
+          </div>
+          
+          <div class="account-card premium-card" data-type="premium">
+            <div class="card-number">02</div>
+            <span class="card-label premium">Paid membership</span>
+            <h3 class="card-title">tanngu-reality Circle</h3>
+            <p class="card-desc">Join the premium membership</p>
+            <ul class="card-features">
+              <li>Priority property assistance</li>
+              <li>Member-only services</li>
+              <li>Dedicated relationship support</li>
+            </ul>
+            <button type="button" class="select-btn premium-btn" data-plan="premium">Select Premium</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Membership Plan (shown when premium selected) -->
+      <div class="membership-plan" id="membershipPlan" style="display: none;">
+        <div class="plan-card">
+          <div class="plan-header">
+            <h3 class="plan-name">tanngu-reality Circle</h3>
+            <div class="plan-price">₹2,000<span class="price-period">/month</span></div>
+          </div>
+          <ul class="plan-features">
+            <li>Priority property consultations</li>
+            <li>Curated opportunities</li>
+            <li>Dedicated relationship support</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Personal Details Form -->
+      <form class="registration-form" id="registrationForm">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" required autocomplete="name" placeholder="Enter your full name">
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="Enter your email">
+        </div>
+        
+        <div class="form-group">
+          <label for="mobile">Mobile Number</label>
+          <input type="tel" id="mobile" name="mobile" required autocomplete="tel" placeholder="Enter your mobile number">
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Create Password</label>
+          <input type="password" id="password" name="password" required autocomplete="new-password" placeholder="Create a secure password">
+        </div>
+
+        <div class="membership-note">
+          <p>Membership starts at ₹2,000. You can review the full payment summary before confirmation.</p>
+        </div>
+
+        <button type="submit" class="submit-btn">Create Account</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="js/registration.js"></script>
+</body>
+</html>
